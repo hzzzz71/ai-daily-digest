@@ -1,0 +1,15 @@
+# .env
+__pycache__/
+*.pyc
+*.pyo
+output/
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 敏感配置文件（包含API密钥）
+.env
